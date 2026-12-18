@@ -1,0 +1,9 @@
+name = "inkspace-publishing-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+FIREBASE_PROJECT_ID = "YOUR_FIREBASE_PROJECT_ID"
+GITHUB_OWNER = "YOUR_GITHUB_USERNAME"
+GITHUB_REPO = "inkspace-blog"
+GITHUB_BRANCH = "main"
