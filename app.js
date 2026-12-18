@@ -2,13 +2,17 @@ import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.10.0/fireba
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, sendPasswordResetEmail, signOut, onAuthStateChanged, updateProfile } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
 
 // Replace these values with your Firebase Web App configuration.
+
 const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY',
-  authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
-  projectId: 'YOUR_PROJECT_ID',
-  appId: 'YOUR_APP_ID'
+  apiKey: "AIzaSyBMv1t3WxCyQu2ECL3_CI2-GvvvPP61A7Q",
+  authDomain: "inkspace-blog-9bb07.firebaseapp.com",
+  projectId: "inkspace-blog-9bb07",
+  storageBucket: "inkspace-blog-9bb07.firebasestorage.app",
+  messagingSenderId: "1015104444635",
+  appId: "1:1015104444635:web:7a09b48883a465d7ee54fe",
+  measurementId: "G-SM0B3FPLY4"
 };
-// Replace this after deploying the Cloudflare Worker.
+eplace this after deploying the Cloudflare Worker.
 const API_BASE = 'https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev';
 
 const app = initializeApp(firebaseConfig);
