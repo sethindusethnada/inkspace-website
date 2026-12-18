@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="InkSpace — a community blogging website.">
+  <title>InkSpace — Stories worth sharing</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home">Ink<span>Space</span></a><nav><a href="#home">Home</a><a href="#articles">Articles</a></nav><div class="account"><span id="user-label">Guest</span><button id="login-open" class="button button-light">Login</button><button id="logout-button" class="button button-light hidden">Logout</button></div></header>
+<main id="home">
+  <section class="hero"><p class="eyebrow">A PLACE FOR YOUR IDEAS</p><h1>Stories worth<br><em>sharing.</em></h1><p>Read, write and share ideas with the InkSpace community.</p><a class="button button-dark" href="#articles">Explore articles</a></section>
+  <section id="articles" class="section"><div class="section-heading"><div><p class="eyebrow">THE COMMUNITY JOURNAL</p><h2>Latest articles</h2></div><button id="write-open" class="button button-dark hidden">＋ Write an article</button></div><div id="status" class="notice">Loading articles…</div><div id="posts-grid" class="posts-grid"></div></section>
+</main>
+<footer><a class="brand" href="#home">Ink<span>Space</span></a><p>Made for curious minds.</p></footer>
+<div id="auth-modal" class="modal hidden"><div class="modal-card"><button class="close" data-close="auth-modal">×</button><p class="eyebrow">JOIN THE COMMUNITY</p><h2 id="auth-title">Welcome back</h2><form id="auth-form"><label id="name-label" class="hidden">Display name<input id="display-name" maxlength="40" autocomplete="name"></label><label>Email address<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" required minlength="6" autocomplete="current-password"></label><button id="auth-submit" class="button button-dark" type="submit">Login</button></form><p id="auth-message" class="form-message"></p><button id="auth-switch" class="text-button">Need an account? Register</button></div></div>
+<div id="editor-modal" class="modal hidden"><div class="modal-card modal-wide"><button class="close" data-close="editor-modal">×</button><p class="eyebrow">YOUR VOICE MATTERS</p><h2 id="editor-title">Write an article</h2><form id="post-form"><label>Article title<input id="post-title" maxlength="120" required placeholder="Give your article a title"></label><label>Article content<textarea id="post-body" rows="11" maxlength="15000" required placeholder="Start writing your story…"></textarea></label><div class="form-actions"><button type="button" class="button button-light" data-close="editor-modal">Cancel</button><button id="publish-button" class="button button-dark" type="submit">Publish article</button></div></form><p id="post-message" class="form-message"></p></div></div>
+<div id="read-modal" class="modal hidden"><article class="modal-card modal-wide"><button class="close" data-close="read-modal">×</button><p id="read-meta" class="eyebrow"></p><h2 id="read-title"></h2><div id="read-body" class="article-body"></div><div id="read-owner-actions" class="form-actions hidden"><button id="edit-post" class="button button-light">Edit</button><button id="delete-post" class="button button-danger">Delete</button></div></article></div>
+<script type="module" src="app.js"></script>
+</body></html>
